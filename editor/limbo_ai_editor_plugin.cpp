@@ -1993,9 +1993,7 @@ void LimboAIEditorPlugin::_make_visible(bool p_visible) {
 #endif
 	//limbo_ai_editor->set_visible(p_visible);
 	if (p_visible) {
-		limbo_ai_dock->make_visible();
-	} else {
-		limbo_ai_dock->hide();
+		EditorDockManager::get_singleton()->focus_dock(limbo_ai_dock);
 	}
 }
 
